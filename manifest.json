@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "FLEX Notifier (Tab-scrape)",
+  "version": "1.1",
+  "description": "Notifies when marks/attendance change on FLEX by opening the portal tab and reading the DOM (avoids CORS).",
+  "permissions": ["storage", "alarms", "notifications", "tabs", "scripting"],
+  "host_permissions": [
+    "https://flex.nu.edu.pk/*",
+    "https://flexstudent.nu.edu.pk/*",
+    "https://*.nu.edu.pk/*",
+    "http://localhost:8000/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "options_page": "options.html",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": { "48": "icon48.png" }
+  },
+  "icons": { "48": "icon48.png" }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>FLEX Notifier — Options</title>
+  </head>
+  <body style="font-family: Arial; padding: 10px">
+    <h3>FLEX Notifier — Options</h3>
+
+    <label
+      >URL to monitor:<br />
+      <input id="url" style="width: 100%" />
+    </label>
+    <br /><br />
+
+    <label
+      >CSS selector to extract (example: '#marksTable' or '.attendance'):<br />
+      <input id="selector" style="width: 100%" />
+    </label>
+    <br /><br />
+
+    <label
+      >Mode:
+      <select id="mode">
+        <option value="text">Text comparison</option>
+        <option value="count">Count rows (useful for tables)</option>
+        <option value="regex">Regex (provide pattern)</option>
+      </select>
+    </label>
+    <br /><br />
+
+    <label
+      >Regex (if mode = regex):<br />
+      <input id="regex" style="width: 100%" />
+    </label>
+    <br /><br />
+
+    <label
+      >Polling interval (minutes, min 1):<br />
+      <input id="interval" type="number" min="1" value="5" />
+    </label>
+    <br /><br />
+
+    <button id="save">Save</button>
+    <button id="check">Check now</button>
+    <div id="status" style="margin-top: 10px; color: green"></div>
+
+    <script src="options.js"></script>
+  </body>
+</html>
